@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diah Adelia Hanabayan – Portofolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F7F9; --card:#FFFFFF; --ink:#1D2433; --muted:#5B6475; --line:#DCE0E7;
+  --crimson:#9C2A2A; --crimson-text:#9C2A2A;
+  --head:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Figtree","Segoe UI",system-ui,sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#12151C;--card:#1A1F29;--ink:#ECEEF2;--muted:#9BA3B2;--line:#2B3240;--crimson-text:#E58B8B;}
+}
+:root[data-theme="dark"]{--bg:#12151C;--card:#1A1F29;--ink:#ECEEF2;--muted:#9BA3B2;--line:#2B3240;--crimson-text:#E58B8B;}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.65}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--crimson-text);outline-offset:3px;border-radius:4px}
+.wrap{max-width:66rem;margin:0 auto;padding:0 1.5rem}
+
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.brand{font-family:var(--head);font-weight:600;font-size:1.25rem;text-decoration:none}
+.top nav{display:flex;gap:1.5rem;flex-wrap:wrap}
+.top nav a{text-decoration:none;color:var(--muted);font-weight:500;font-size:.98rem}
+.top nav a:hover{color:var(--crimson-text)}
+
+.hero-grid{display:block;max-width:44rem;padding:5rem 0 5.5rem}
+.hero h1{font-family:var(--head);font-weight:600;font-size:clamp(2.8rem,7vw,4.9rem);line-height:1.02;letter-spacing:-.02em;margin:0 0 1rem}
+.role{color:var(--crimson-text);font-weight:600;font-size:1.2rem;margin:0 0 1.25rem}
+.hero p.intro{color:var(--muted);font-size:1.15rem;max-width:32rem;margin:0 0 2rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{font:600 1rem var(--body);text-decoration:none;padding:.8rem 1.4rem;border-radius:.45rem;border:1.5px solid var(--ink)}
+.btn.primary{background:var(--crimson);border-color:var(--crimson);color:#fff}
+.btn.primary:hover{filter:brightness(1.15)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+.portrait{position:relative;width:100%;max-width:21rem;justify-self:end}
+.portrait::before{content:"";position:absolute;inset:1.1rem -1.1rem -1.1rem 1.1rem;border:2px solid var(--crimson);border-radius:.75rem}
+.portrait img{position:relative;display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:.75rem;background:var(--crimson)}
+
+section{padding:4.5rem 0 0}
+h2{font-family:var(--head);font-weight:600;font-size:clamp(1.9rem,5vw,2.6rem);letter-spacing:-.01em;margin:0 0 .75rem}
+h2::after{content:"";display:block;width:3rem;height:3px;background:var(--crimson);margin-top:.6rem}
+.lead{color:var(--muted);max-width:40rem;margin:1rem 0 2.5rem}
+
+.timeline{list-style:none;margin:0;padding:0}
+.job{display:grid;grid-template-columns:12rem 1fr;gap:.2rem 2.5rem;padding:1.9rem 0;border-top:1px solid var(--line)}
+.job:last-child{border-bottom:1px solid var(--line)}
+.job header{display:contents}
+.job time{grid-column:1;grid-row:1;color:var(--muted);font-weight:500;font-size:.97rem;padding-top:.2rem}
+.job header>div{grid-column:2;grid-row:1}
+.job ul{grid-column:2;grid-row:2}
+.job h3{font-family:var(--head);font-weight:600;font-size:1.4rem;margin:0;line-height:1.25}
+.job .co{color:var(--crimson-text);font-weight:500;margin:.1rem 0 .7rem;font-size:1rem}
+.job ul{margin:0;padding-left:1.1rem}
+.job li{margin:.3rem 0;max-width:44rem}
+.job li::marker{color:var(--crimson-text)}
+.job li.new{font-weight:600}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2rem}
+.skill{border-top:2px solid var(--crimson);padding-top:1rem}
+.skill h3{font-family:var(--head);font-weight:600;font-size:1.25rem;margin:0 0 .8rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
+.chips li{background:var(--card);border:1px solid var(--line);border-radius:.4rem;padding:.3rem .75rem;font-size:.95rem}
+
+.edu{border-left:3px solid var(--crimson);padding:.2rem 0 .2rem 1.5rem;max-width:44rem;margin-top:1.5rem}
+.edu h3{font-family:var(--head);font-weight:600;margin:0;font-size:1.35rem}
+.edu .meta{color:var(--muted);margin:.1rem 0 .7rem}
+.edu p{margin:0}
+
+.contact{margin-top:5rem;background:#1D2433;color:#fff;padding:4rem 0 3.5rem}
+.contact h2{color:#fff}
+.contact .lead{color:#C9CEDA;margin-bottom:1.75rem}
+.contact .btn{border-color:#fff;color:#fff}
+.contact .btn.primary{background:#fff;color:#1D2433}
+.contact .btn.primary:hover{background:#E6E9F0;filter:none}
+.contact .btn.ghost:hover{background:#fff;color:#1D2433}
+.contact address{font-style:normal;margin-top:2rem;color:#C9CEDA;font-size:.98rem}
+
+@media (max-width:48rem){
+  .hero-grid{padding:3rem 0 3.5rem}
+  .portrait{order:-1;justify-self:start;max-width:15rem}
+  .job{grid-template-columns:1fr;padding:1.5rem 0}
+  .job time,.job header>div,.job ul{grid-column:1}
+  .job time{grid-row:1;padding:0}.job header>div{grid-row:2}.job ul{grid-row:3}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="#tentang">Diah Adelia Hanabayan</a>
+      <nav aria-label="Navigasi">
+        <a href="#pengalaman">Pengalaman</a><a href="#keahlian">Keahlian</a><a href="#pendidikan">Pendidikan</a><a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <h1>Diah Adelia Hanabayan</h1>
+        <p class="role">Admin Marketplace dan Operator Produksi</p>
+        <p class="intro">Teliti, terbiasa bekerja dengan target dan standar kualitas, dan sedang mengembangkan keahlian di bidang teknologi. Berbasis di Jayanti, Kabupaten Tangerang.</p>
+        <div class="actions">
+          <a class="btn primary" href="#kontak">Hubungi saya</a>
+          <a class="btn ghost" href="#pengalaman">Lihat pengalaman</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="tentang">
+  <div class="wrap">
+    <h2>Tentang saya</h2>
+    <p class="lead">Dua tahun di bidang manufaktur membentuk cara kerja saya: berpikir analitis, bekerja terstruktur, dan cepat beradaptasi di lingkungan yang dinamis. Saya menghargai fleksibilitas dan kolaborasi, dan terus belajar agar bisa berkontribusi di bidang teknologi dan industri.</p>
+  </div>
+</section>
+
+<section id="pengalaman">
+  <div class="wrap">
+    <h2>Pengalaman kerja</h2>
+    <p class="lead">Dari penjualan langsung, produksi pabrik, sampai toko online.</p>
+    <ol class="timeline">
+
+      <li class="job">
+        <header>
+          <div><h3>Admin Marketplace</h3><p class="co">UMKM Hijab Rashiqaahijab, Jayanti</p></div>
+          <time>Juni 2026 – Agustus 2026</time>
+        </header>
+        <ul>
+          <li>Memproses dan mengemas pesanan setiap hari dengan teliti, lalu menyerahkannya ke ekspedisi tepat waktu.</li>
+          <li>Melayani calon pembeli lewat diskusi produk dan chat dengan ramah dan solutif.</li>
+          <li>Mengunggah produk baru lengkap dengan deskripsi menarik, harga, dan foto yang rapi.</li>
+          <li>Memantau stok gudang dan memperbarui datanya secara real-time di marketplace.</li>
+          <li class="new">Mengedit dan mengunggah video setiap hari untuk menarik pembeli.</li>
+        </ul>
+      </li>
+
+      <li class="job">
+        <header>
+          <div><h3>Operator Produksi (kontrak)</h3><p class="co">PT Fonusa Agung Mulia, Cikande, Kab. Serang</p></div>
+          <time>Oktober 2024 – Juni 2026</time>
+        </header>
+        <ul>
+          <li>Mengoperasikan dan memantau mesin produksi agar produk tetap efisien dan konsisten.</li>
+          <li>Memeriksa dan menguji kualitas produk secara rutin sesuai SOP perusahaan.</li>
+          <li>Meningkatkan efisiensi produksi melalui optimalisasi proses kerja.</li>
+          <li>Menjaga kepatuhan K3 dan kebersihan area kerja dengan 5R rutin.</li>
+          <li>Melakukan perawatan dasar dan mengatasi masalah kecil pada peralatan untuk menekan downtime.</li>
+        </ul>
+      </li>
+
+      <li class="job">
+        <header>
+          <div><h3>Helper (kontrak)</h3><p class="co">PT Mayora Indah Tbk, Jayanti</p></div>
+          <time>Oktober 2023 – Juni 2024</time>
+        </header>
+        <ul>
+          <li>Membantu operator agar produksi berjalan lancar dan sesuai standar kualitas.</li>
+          <li>Menyiapkan dan menangani bahan baku, memastikan suplai di produksi tersedia.</li>
+          <li>Membantu pengemasan dan pelabelan produk jadi.</li>
+          <li>Menjaga kebersihan area kerja (5R) dan kepatuhan K3.</li>
+          <li>Menulis laporan bahan harian dan potensi masalah produksi.</li>
+        </ul>
+      </li>
+
+      <li class="job">
+        <header>
+          <div><h3>Sales / Promotor</h3><p class="co">PT World Innovative Telecommunication, Kab. Tangerang</p></div>
+          <time>Januari 2023 – Juni 2023</time>
+        </header>
+        <ul>
+          <li>Menjual dan mempromosikan produk langsung di outlet dan event untuk mencapai target penjualan.</li>
+          <li>Menjelaskan keunggulan, manfaat, dan harga produk dengan jelas sehingga mendorong pembelian.</li>
+          <li>Menjaga hubungan baik dengan pelanggan dan pihak toko untuk meningkatkan pembelian ulang.</li>
+          <li>Menata display produk, memantau stok, dan melaporkan kebutuhan restock tepat waktu.</li>
+          <li>Membuat laporan penjualan harian, mencatat masukan pelanggan dan aktivitas kompetitor.</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="keahlian">
+  <div class="wrap">
+    <h2>Keahlian</h2>
+    <p class="lead">Gabungan kemampuan kerja lapangan, administrasi, dan teknologi.</p>
+    <div class="skills">
+      <div class="skill">
+        <h3>Kerja bersama orang</h3>
+        <ul class="chips">
+          <li>Komunikasi efektif</li><li>Kerja sama tim</li><li>Pemecahan masalah</li><li>Kepemimpinan</li><li>Manajemen waktu</li><li>Adaptif dan fleksibel</li>
+        </ul>
+      </div>
+      <div class="skill">
+        <h3>Administrasi dan data</h3>
+        <ul class="chips">
+          <li>Microsoft Word</li><li>Excel</li><li>PowerPoint</li><li>Analisis data</li><li>Pengelolaan database</li>
+        </ul>
+      </div>
+      <div class="skill">
+        <h3>Kreatif dan teknologi</h3>
+        <ul class="chips">
+          <li>Desain di Canva</li><li>Edit video</li><li>Python</li><li>C++</li><li>Java</li><li>CSS</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pendidikan">
+  <div class="wrap">
+    <h2>Pendidikan</h2>
+    <div class="edu" style="margin-top:1.5rem">
+      <h3>SMAN 16 Kab. Tangerang, Jayanti</h3>
+      <p class="meta">Ilmu Pengetahuan Sosial, 2019 – 2022</p>
+      <p>Aktif berorganisasi di OSIS dan organisasi pencinta alam: pernah menjabat sebagai sekretaris OSIS dan ketua organisasi pencinta alam.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="contact" id="kontak">
+  <div class="wrap">
+    <h2>Mari bekerja sama</h2>
+    <p class="lead">Terbuka untuk peluang kerja baru. Hubungi saya lewat email, WhatsApp, atau lihat proyek kode saya di GitHub.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:adeliahanabayan@gmail.com">Kirim email</a>
+      <a class="btn ghost" href="https://wa.me/6283136697905">Chat WhatsApp</a>
+      <a class="btn ghost" href="https://github.com/adeliahanabayan-dotcom">Buka GitHub</a>
+    </div>
+    <address>083136697905 · adeliahanabayan@gmail.com<br>Kp. Warudoyong RT 004/002, Desa Jayanti, Kec. Jayanti</address>
+  </div>
+</footer>
+
+</body>
+</html>
